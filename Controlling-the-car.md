@@ -20,6 +20,6 @@ class ExampleBot extends Client {
 
 let manager = new Manager(
   ExampleBot,
-  3215 // This is the defualt port used by EasyRLBotExample
+  3215 // This is the default port used by EasyRLBotExample
 );
 ```
