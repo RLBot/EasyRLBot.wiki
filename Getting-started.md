@@ -4,4 +4,4 @@ When making a bot you want to make a new class that is going to extend Client. T
 
 Here is an example of a bot using typescript and EasyRLBot. Instructions on how to use it is available the repo.
 
-[SWZ-github/EasyRLBotExample](https://github.com/SWZ-github/EasyRLBotExample)
+[RLBot/EasyRLBotExample](https://github.com/RLBot/EasyRLBotExample)
