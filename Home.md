@@ -11,4 +11,5 @@ These docs cover most of the functionality but if there is something not in the 
 - [RLBot Github](https://github.com/RLBot/RLBot)
 - [RLBot Discord](https://discord.gg/qk6dxjAZAU)
 - [NPM Page](https://npmjs.org/easyrlbot)
+- [Example bot](https://github.com/RLBot/EasyRLBotExample)
 
