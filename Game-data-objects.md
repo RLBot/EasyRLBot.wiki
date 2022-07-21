@@ -4,14 +4,14 @@ This part is from [SuperVKs package](https://github.com/SuperVK/RLBotJS#game-dat
 
 ```js
 {
-  throttle: 0, /// -1 for fuzll reverse, 1 for full forward
+  throttle: 0, /// -1 for full reverse, 1 for full forward
   steer: 0, /// -1 for full left, 1 for full right
   pitch: 0, /// -1 for nose down, 1 for nose up
   yaw: 0, /// -1 for full left, 1 for full right
   roll: 0, /// -1 for roll left, 1 for roll right
   jump: false, /// true if you want to press the jump button
   boost: false, /// true if you want to press the boost button
-  handbrake: false, /// true if you want to press the handbrake button
+  handbrake: false, /// true if you want to press the handbrake button (powerslide)
   useItem: false, /// true if you want to use a rumble item
 }
 ```
